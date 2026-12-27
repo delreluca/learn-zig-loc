@@ -1,1 +1,4 @@
 * text=auto
+
+# Preserve line endings of test assets
+src/test_assets/* -text
